@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Yaligar and Company</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .admin-sidebar {
+            width: 250px;
+            background: var(--primary);
+            color: white;
+            min-height: 100vh;
+            padding: 30px 20px;
+            position: fixed;
+        }
+
+        .admin-main {
+            margin-left: 250px;
+            padding: 40px;
+        }
+
+        .admin-sidebar h2 {
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .sidebar-link {
+            display: block;
+            padding: 12px 15px;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+
+        .sidebar-link:hover,
+        .sidebar-link.active {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body style="background: #f4f7f6;">
+    <div class="admin-sidebar">
+        <h2>Yaligar and Company Admin</h2>
+        <a href="#" class="sidebar-link active"><i class="fas fa-home"></i> Dashboard</a>
+        <a href="#" class="sidebar-link"><i class="fas fa-box"></i> Products</a>
+        <a href="#" class="sidebar-link"><i class="fas fa-shopping-bag"></i> Orders</a>
+        <a href="#" class="sidebar-link"><i class="fas fa-users"></i> Customers</a>
+        <a href="index.html" class="sidebar-link" style="margin-top: 50px;"><i class="fas fa-sign-out-alt"></i>
+            Logout</a>
+    </div>
+
+    <div class="admin-main">
+        <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
+            <h1>Dashboard Overview</h1>
+            <button class="btn btn-primary" onclick="alert('Add Product Modal Open')"><i class="fas fa-plus"></i> Add
+                New Product</button>
+        </header>
+
+        <div class="stats-grid">
+            <div class="glass" style="padding: 20px;">
+                <p style="color: #666;">Total Sales</p>
+                <h2 style="font-size: 2rem;">₹45,280</h2>
+            </div>
+            <div class="glass" style="padding: 20px;">
+                <p style="color: #666;">Total Orders</p>
+                <h2 style="font-size: 2rem;">124</h2>
+            </div>
+            <div class="glass" style="padding: 20px;">
+                <p style="color: #666;">Total Products</p>
+                <h2 style="font-size: 2rem;">48</h2>
+            </div>
+        </div>
+
+        <div class="glass" style="padding: 30px;">
+            <h3>Recent Orders</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#ORD1234</td>
+                        <td>Amit Sharma</td>
+                        <td>Basmati Rice (5kg)</td>
+                        <td>₹600</td>
+                        <td><span style="color: orange;">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>#ORD1233</td>
+                        <td>Priya Gupta</td>
+                        <td>Toor Dal (2kg)</td>
+                        <td>₹320</td>
+                        <td><span style="color: green;">Delivered</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
